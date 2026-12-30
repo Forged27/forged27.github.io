@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://forgedafterdark.com
+Sitemap: https://forgedafterdark.com/sitemap.xml
